@@ -1,0 +1,27 @@
+{
+  "name": "headroom",
+  "version": "0.1.0",
+  "description": "A lightweight capacity and risk calculator for operational teams.",
+  "type": "module",
+  "main": "src/headroom.js",
+  "bin": {
+    "headroom": "src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "capacity",
+    "operations",
+    "staffing",
+    "risk",
+    "planning",
+    "headroom"
+  ],
+  "author": "Ye Lei",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

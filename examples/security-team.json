@@ -1,0 +1,8 @@
+{
+  "name": "Shanghai site security team",
+  "capacityHours": 1440,
+  "committedHours": 1188,
+  "reserveHours": 180,
+  "warningThreshold": 0.75,
+  "criticalThreshold": 0.9
+}
